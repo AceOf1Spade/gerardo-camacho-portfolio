@@ -1,0 +1,273 @@
+/* ♠ Built by Spade | AceOfEntertainment
+   Professional Portfolio
+*/
+
+/* ==============================
+   COLORS / GLOBAL SETTINGS
+   ============================== */
+
+:root {
+  color-scheme: light;
+
+  --ink: #20252b;
+  --muted: #535961;
+  --accent: #795525;
+  --panel: #fffdf9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f2ec;
+  color: var(--ink);
+  font: 16px/1.6 system-ui, sans-serif;
+}
+
+main,
+nav,
+footer {
+  width: min(1100px, calc(100% - 36px));
+  margin: auto;
+}
+
+/* ==============================
+   TYPOGRAPHY / LINKS
+   ============================== */
+
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  margin: 0 0 14px;
+}
+
+h1 {
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  letter-spacing: -.07em;
+}
+
+h2 {
+  font-size: clamp(1.9rem, 5vw, 3rem);
+  letter-spacing: -.04em;
+}
+
+p {
+  color: var(--muted);
+  max-width: 66ch;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+:focus-visible {
+  outline: 2px solid #087f8c;
+  outline-offset: 4px;
+}
+
+.tag {
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.section-label {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* ==============================
+   NAVIGATION
+   ============================== */
+
+nav {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  padding: 22px 0;
+  border-bottom: 1px solid #d9d3c9;
+}
+
+nav strong {
+  margin-right: auto;
+}
+
+/* ==============================
+   SECTIONS / SHARED LAYOUT
+   ============================== */
+
+section {
+  padding: 50px 0;
+  border-bottom: 1px solid #d9d3c9;
+}
+
+.hero,
+.feature {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.grid,
+.photos {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(245px, 100%), 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+/* ==============================
+   IMAGES / CAPTIONS
+   ============================== */
+
+img {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: .9rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.hero img {
+  height: clamp(310px, 46vw, 510px);
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.photos img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.promo {
+  max-width: 350px;
+}
+
+/* ==============================
+   BUTTONS
+   ============================== */
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  margin: 0 12px 10px 0;
+}
+
+/* ==============================
+   PROJECT / EXPERIENCE CARDS
+   ============================== */
+
+article {
+  background: var(--panel);
+  border: 1px solid #d9d3c9;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+article p {
+  margin: 0 0 12px;
+}
+
+/* ==============================
+   WEB DEVELOPMENT COLORS
+   ============================== */
+
+#web {
+  --accent: #087f8c;
+}
+
+#web h2 {
+  color: #14233b;
+}
+
+#web article {
+  background: #f5f8fa;
+  border-color: #cadcde;
+}
+
+/* ==============================
+   FEATURED YOUTUBE VIDEO
+   ============================== */
+
+.video-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin: 24px 0 16px;
+  background: #14233b;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==============================
+   PHOTOGRAPHY CREDITS
+   ============================== */
+
+.credit {
+  font-size: .88rem;
+  max-width: 75ch;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+
+footer {
+  padding: 24px 0;
+}
+
+/* ==============================
+   MOBILE LAYOUT
+   ============================== */
+
+@media (max-width: 690px) {
+  .hero,
+  .feature {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 32px 0;
+  }
+}
+
+/* ==============================
+   ACCESSIBILITY / REDUCED MOTION
+   ============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
